@@ -1,0 +1,43 @@
+# ============================================
+# PaperMind AI 后端依赖
+# ============================================
+
+# --- Web 框架 ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+
+# --- 配置管理 ---
+pydantic==2.10.3
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+
+# --- LangChain 生态 ---
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-chroma==0.1.4
+
+# --- 向量数据库 ---
+chromadb==0.5.23
+
+# --- Embedding 模型 ---
+sentence-transformers==3.3.1
+torch>=2.0.0
+
+# --- 文档解析 ---
+PyMuPDF==1.25.3
+markdown==3.7.0
+unstructured==0.16.14
+
+# --- 异步支持 ---
+httpx==0.28.1
+sse-starlette==2.2.1
+
+# --- 工具 ---
+python-dotenv==1.0.1
+loguru==0.7.3
+tenacity==9.0.0
+tiktoken==0.8.0
+
+# --- 生产部署 ---
+gunicorn==23.0.0
